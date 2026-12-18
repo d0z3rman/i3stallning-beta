@@ -28,4 +28,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://i3stallning.se/sitemap.xml
+Sitemap: https://www.i3stallning.se/sitemap.xml

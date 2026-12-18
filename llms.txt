@@ -25,7 +25,7 @@ Skicka en offertförfrågan och berätta gärna om adress, typ av ställning, un
 
 ## Webbplats
 
-- [i3 Ställning](https://i3stallning.se/): Startsida med tjänster, exempel på planeringsunderlag, information om trygghet och kontaktuppgifter.
-- [Tjänster](https://i3stallning.se/#tjanster): Vad vi gör.
-- [Vanliga frågor](https://i3stallning.se/#fragor): Frågor och svar om ställningar, arbetsområde och offert.
-- [Kontakt](https://i3stallning.se/#kontakt): Offert och kontaktuppgifter.
+- [i3 Ställning](https://www.i3stallning.se/): Startsida med tjänster, exempel på planeringsunderlag, information om trygghet och kontaktuppgifter.
+- [Tjänster](https://www.i3stallning.se/#tjanster): Vad vi gör.
+- [Vanliga frågor](https://www.i3stallning.se/#fragor): Frågor och svar om ställningar, arbetsområde och offert.
+- [Kontakt](https://www.i3stallning.se/#kontakt): Offert och kontaktuppgifter.
